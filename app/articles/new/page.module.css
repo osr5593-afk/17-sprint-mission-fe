@@ -1,0 +1,107 @@
+﻿.page {
+  width: min(1200px, 100% - 48px);
+  margin: 24px auto 80px;
+  color: #1f2937;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+.heading h1 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 32px;
+}
+
+.heading button {
+  min-width: 74px;
+  height: 42px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 8px;
+  background: #3692ff;
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.heading button:enabled:hover {
+  background: #1967d6;
+}
+
+.heading button:disabled {
+  background: #9ca3af;
+  cursor: default;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 26px;
+}
+
+.field + .field {
+  margin-top: 24px;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 16px 24px;
+  border: none;
+  border-radius: 12px;
+  background: #f3f4f6;
+  color: inherit;
+  font: 400 16px/24px system-ui, sans-serif;
+}
+
+.field textarea {
+  min-height: 282px;
+  resize: vertical;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #9ca3af;
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: 2px solid #3692ff;
+}
+
+.page p {
+  color: #b91c1c;
+}
+
+@media (max-width: 743px) {
+  .page {
+    width: calc(100% - 32px);
+    margin-top: 16px;
+  }
+
+  .heading {
+    margin-bottom: 24px;
+  }
+
+  .field {
+    gap: 12px;
+    font-size: 16px;
+  }
+
+  .field + .field {
+    margin-top: 16px;
+  }
+
+  .field textarea {
+    min-height: 200px;
+  }
+}
