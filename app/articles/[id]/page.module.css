@@ -1,0 +1,141 @@
+﻿.detail {
+  width: min(1200px, 100% - 48px);
+  margin: 32px auto 192px;
+  color: #1f2937;
+  overflow-wrap: anywhere;
+}
+
+.detail article { position: relative; }
+.detail button {
+  font: inherit;
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.detail h1 {
+  margin: 0 36px 16px 0;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.detail p {
+  margin: 24px 0 32px;
+  white-space: pre-wrap;
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+.info, .author, .like, .back {
+  display: flex;
+  align-items: center;
+}
+
+.info {
+  gap: 32px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.author { gap: 16px; font-size: 14px; color: #4b5563; }
+.author svg { width: 40px; }
+.author time { margin-left: 8px; color: #94a3b8; }
+.info form { border-left: 1px solid #e5e7eb; padding-left: 32px; }
+
+.info .like {
+  border: 1px solid #e5e7eb;
+  border-radius: 24px;
+  gap: 6px;
+  padding: 4px 12px;
+  color: #64748b;
+  fill: none;
+}
+
+.like[aria-pressed="true"] { color: #3692ff; fill: currentColor; }
+
+.menu { position: absolute; right: 0; top: 0; color: #64748b; }
+.menu > button { font-size: 22px; width: 28px; height: 30px; }
+.menu div {
+  position: absolute;
+  right: 0;
+  z-index: 1;
+  width: 140px;
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.menu div button { width: 100%; padding: 12px; font-size: 14px; }
+.menu button:hover { background: #f3f4f6; }
+.menu button + button { border-top: 1px solid #e5e7eb; }
+
+.editor { display: grid; gap: 12px; margin-bottom: 40px; }
+.editor label { font-weight: 600; }
+.editor textarea, .editor input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  border-radius: 12px;
+  background: #f3f4f6;
+  padding: 18px 24px;
+  font: inherit;
+}
+
+.editor textarea { min-height: 104px; resize: vertical; }
+.editor textarea::placeholder { color: #9ca3af; }
+.editor div { display: flex; justify-content: flex-end; gap: 8px; margin-top: 4px; }
+.editor button {
+  background: #3692ff;
+  color: white;
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-weight: 600;
+}
+
+.editor button:disabled, .editor button[type="button"] { background: #9ca3af; }
+.editor button:disabled { cursor: default; }
+
+.comment {
+  background: #fcfcfc;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+}
+
+.comment p { font-size: 14px; margin: 0 36px 24px 0; }
+.comment .author { font-size: 12px; gap: 8px; }
+.comment svg { width: 32px; }
+.comment time { display: block; margin: 4px 0 0; }
+.comment .editor { margin: 0; }
+
+.back {
+  margin: 64px auto 0;
+  width: fit-content;
+  padding: 0 40px;
+  height: 48px;
+  background: #3692ff;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  gap: 10px;
+  border-radius: 32px;
+  text-decoration: none;
+}
+
+.back span { font-size: 24px; }
+.back:hover, .editor button:enabled:hover { background: #1967d6; }
+
+@media (max-width: 743px) {
+  .detail { width: calc(100% - 32px); margin: 24px auto 96px; }
+  .info { gap: 12px; flex-wrap: wrap; }
+  .info form { padding-left: 12px; }
+  .author { gap: 6px; font-size: 12px; }
+  .info .like { padding: 4px 8px; font-size: 14px; }
+  .like svg { width: 22px; }
+  .menu div { width: 110px; }
+  .menu div button { font-size: 12px; }
+  .editor { margin-bottom: 24px; }
+  .back { margin-top: 40px; }
+}
