@@ -1,0 +1,83 @@
+﻿.header {
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  max-width: 1600px;
+  height: 69px;
+  margin: 0 auto;
+  padding: 0 40px;
+  white-space: nowrap;
+}
+
+.inner a {
+  text-decoration: none;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #3692ff;
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.nav {
+  display: flex;
+  gap: 40px;
+}
+
+.nav a {
+  color: #374151;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.nav a[aria-current],
+.nav a:hover {
+  color: #3692ff;
+}
+
+.login {
+  margin-left: auto;
+  padding: 12px 24px;
+  border-radius: 8px;
+  background: #3692ff;
+  color: #fff;
+  font-weight: 600;
+  line-height: 18px;
+}
+
+.login:hover {
+  background: #1967d6;
+}
+
+@media (max-width: 700px) {
+  .inner {
+    padding: 0 16px;
+    gap: 16px;
+  }
+
+  .logo span {
+    display: none;
+  }
+
+  .nav {
+    gap: 12px;
+  }
+
+  .nav a,
+  .login {
+    font-size: 14px;
+  }
+
+  .login {
+    padding: 10px 14px;
+  }
+}

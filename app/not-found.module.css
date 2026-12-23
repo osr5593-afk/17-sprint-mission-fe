@@ -1,0 +1,17 @@
+.notFound {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.content {
+  margin: 0 0 24px;
+  color: var(--muted);
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #ffffff;
+}
