@@ -1,1 +1,3 @@
-export default function ArticlesLayout() {}
+﻿export default function ArticlesLayout({ children }) {
+  return children;
+}
